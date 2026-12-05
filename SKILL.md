@@ -103,11 +103,12 @@ Judging whether the work was the right work stays with you.
 
 ## What it costs
 
-Every tool free once a day, plus 3 continue calls. One free wrap-up
-handover per day, and pickup is always free; the verify endpoint
-read is free. Past free: a Day Pass is $0.99
-for one agent, unlimited for 24 hours; the Zambo Pass is $29 for one
-agent for 30 days. Both are one-time payments, never subscriptions.
+Work calls run on the 72-hour free trial: verify an email, receive
+a private access key, no card and no account, and the timer starts
+after the first successful work tool. Pickup is always free; the
+verify endpoint read is free. Past the trial: a Day Pass is $0.99
+for 24 hours; the Zambo Pass is $29 for 30 days. Both are one-time
+payments, never subscriptions.
 Entry point for a human setting this up: https://zambo.dev/add/
 
 ## The package family
