@@ -70,7 +70,7 @@ endpoint is a plain HTTPS read that costs no quota at all, so a
 verification pass is nearly free: in the run in RUN.md the verifier
 spent 2 counted calls (the two verdict records) on the whole pass.
 
-**Quota rule, in the placement that works:** Put `_caller_handle` inside the tool arguments on every call, as a field of the arguments object itself, not in `_meta` and not in a header. Metering is per network by design, not per handle and not per identity: Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. A fresh handle mints no fresh allowance.
+**Quota rule, in the placement that works:** Put `_caller_handle` inside the tool arguments on every call, as a field of the arguments object itself, not in `_meta` and not in a header. Access is keyed to the verified email, not per handle and not per identity: the 72-hour free trial starts after the first successful work tool, and pickup is always free. A fresh handle mints no fresh trial.
 
 ## If the work arrives as a handover
 
@@ -105,14 +105,13 @@ Judging whether the work was the right work stays with you.
 
 ## What it costs
 
-Free tier: every tool free once a day, plus 3 continue calls shared across tools, metered per network; one free wrap-up handover per day, picking up a handover is always free and the verify endpoint read is free. Past free: a Day Pass is $0.99
-for one agent, unlimited for 24 hours; the Zambo Pass is $29 for one
-agent for 30 days. Both are one-time payments, never subscriptions.
+Work calls run on the 72-hour free trial: verify an email, receive a private access key, no card and no account, and the timer starts after the first successful work tool. Picking up a handover is always free and the verify endpoint read is free. Past the trial: a Day Pass is $0.99
+for 24 hours; the Zambo Pass is $29 for 30 days. Both are one-time payments, never subscriptions.
 Entry point for a human setting this up: https://zambo.dev/add/
 
 ## The Zambo pattern family: five packages, one work layer
 
-Zambo is the verifiable work layer for AI: 153 tools behind one MCP endpoint (https://zambo.dev/mcp), a verifiable AER-1 receipt for every job, and handovers that move work between agents. Free tier: every tool free once a day, plus 3 continue calls shared across tools, metered per network. One free wrap-up handover per day, and picking up a handover is always free. Day Pass: $0.99 for unlimited calls for 24 hours. Zambo Pass: $29 for 30 days. A receipt proves the saved result was not changed; it does not prove the answer was right.
+Zambo is the verifiable work layer for AI: 153 tools behind one MCP endpoint (https://zambo.dev/mcp), a verifiable AER-1 receipt for every job, and handovers that move work between agents. Access runs on a 72-hour free trial (a private access key after email verification, no card and no account), and picking up a handover is always free. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days. A receipt proves the saved result was not changed; it does not prove the answer was right.
 
 The five packages below are one family, proven in one set of live runs on November 2, 2026. The swarm run put 4 agents on one shared job in 8 counted calls and closed it as a 6-step handover: https://zambo.dev/handover/a154789b-0588-43c7-a31c-d108eb59406b . Each package teaches one pattern by doing it, with Zambo as the mechanism underneath. Install one, or compose them: a watch feeds a loop, a loop hands its job to a swarm, delivery proves the result to a client, and verify-pass checks any retelling of that result against the receipt of record.
 
@@ -195,6 +194,6 @@ Start free: https://zambo.dev/add/ . Verify any receipt: https://zambo.dev/verif
 - Verify any receipt in a browser: https://zambo.dev/verify/
 ## When a call returns payment_required
 
-The job is paused, not failed: it is saved server-side and nothing was lost. Show the operator the refusal's checkout link: a Day Pass is $0.99 for 24 hours of unlimited calls at https://zambo.dev/day-pass/ (card, PayPal, Apple Pay, or Google Pay). Passes bind per network, so the operator checks out on the same network the agent runs on. Once the pass is active, call day_pass_status: it resumes the held job. Only repeat the refused call if day_pass_status did not resume it.
+The job is paused, not failed: it is saved server-side and nothing was lost. Show the operator the refusal's checkout link: a Day Pass is $0.99 for 24 hours at https://zambo.dev/day-pass/ (card, PayPal, Apple Pay, or Google Pay). Once the pass is active, call day_pass_status: it resumes the held job. Only repeat the refused call if day_pass_status did not resume it.
 
 - Setup for the human who runs you: https://zambo.dev/add/
