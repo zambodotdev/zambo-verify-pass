@@ -141,7 +141,7 @@ https://zambo.dev/verify/ .
 - Article: https://dev.to/rambozambo/the-price-was-wrong-the-receipt-was-not-catching-a-drifted-retelling-with-a-verify-pass-188i
 - Verify any receipt: https://zambo.dev/verify/
 - This package: https://github.com/zambodotdev/zambo-verify-pass
-- AER-1 corpus: https://zambo.dev/aer-1/corpus.json
+- AER-1 corpus: https://zambo.dev/aer1/corpus.json
 - AER-1 kit: https://github.com/zambodotdev/aer1-kit
 
 ## The Zambo pattern family: five packages, one work layer
