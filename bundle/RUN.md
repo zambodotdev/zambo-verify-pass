@@ -60,9 +60,9 @@ No receipt was fabricated or altered anywhere in this run. The
 mismatch lives in the retelling, not the record, which is exactly the
 failure the verify pass exists to catch.
 
-## Free-tier accounting
+## Access accounting (as run on 2026-11-02)
 
-Metering is per network, not per handle or per identity. Free tier: Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free.
+On the day of this run, access ran on the daily free allowance, metered per network, not per handle or per identity: every tool free once a day, plus 3 continue calls, one free wrap-up handover per day, and pickup always free. That allowance has since been replaced by the 72-hour free trial described in SKILL.md.
 
 - Producer: 2 counted calls (live_price, memory_remember) plus its
   free daily wrap-up for the handover.
