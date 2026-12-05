@@ -9,9 +9,10 @@
  *
  * The pattern itself runs on the live endpoint at
  * https://zambo.dev/mcp and the verify endpoint at
- * https://zambo.dev/api/v2/receipt/{id}/verify. No API key, no
- * account. Every tool free once a day, plus 3 continue calls.
- * One free wrap-up handover per day, and pickup is always free.
+ * https://zambo.dev/api/v2/receipt/{id}/verify, a plain HTTPS
+ * read that needs no key. Work calls run on the 72-hour free trial
+ * (a private access key after email verification, no card and no
+ * account) or a pass, and pickup is always free.
  */
 
 const fs = require("fs");
@@ -42,8 +43,8 @@ Trust the record, not the retelling. A receipt proves the saved
 result was not changed since it was saved, never that the answer
 was right.
 
-Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, pickup is always free, and reading the verify endpoint costs no quota.
-If a run hits the free limit, the scripts pause and print operator guidance: the job is saved, not failed, and the Day Pass link in the guidance unblocks it.
+Work calls run on the 72-hour free trial or a pass, pickup is always free, and reading the verify endpoint costs no quota.
+If a run hits its access limit, the scripts pause and print operator guidance: the job is saved, not failed, and the Day Pass link in the guidance unblocks it.
 Endpoint: https://zambo.dev/mcp
 Guide: https://rambozambodotdev.gitlab.io/aer1-hub/verify-pass-package.html
 `;
