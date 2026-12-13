@@ -103,9 +103,7 @@ Judging whether the work was the right work stays with you.
 
 ## What it costs
 
-Work calls run on the 72-hour free trial: verify an email, receive
-a private access key, no card and no account, and the timer starts
-after the first successful work tool. Pickup is always free; the
+Work calls run on the 72-hour free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account. Pickup is always free; the
 verify endpoint read is free. Past the trial: a Day Pass is $0.99
 for 24 hours; the Zambo Pass is $29 for 30 days. Both are one-time
 payments, never subscriptions.
