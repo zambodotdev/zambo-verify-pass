@@ -11,8 +11,7 @@
  * https://zambo.dev/mcp and the verify endpoint at
  * https://zambo.dev/api/v2/receipt/{id}/verify, a plain HTTPS
  * read that needs no key. Work calls run on the 72-hour free trial
- * (a private access key after email verification, no card and no
- * account) or a pass, and pickup is always free.
+ * (call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account) or a pass, and pickup is always free.
  */
 
 const fs = require("fs");
